@@ -38,6 +38,7 @@ h3 {
   font-size: 20px;
   line-height: 1.2;
   font-weight: 500;
+  margin-bottom: 8px;
 }
 h2 {
   font-size: 36px;
@@ -129,4 +130,12 @@ footer {
 .page-nav {
   display: flex;
   gap: 40px;
+}
+.values-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: stretch;
+  max-width: 1128px;
+  margin: 120px auto;
 }
