@@ -20,12 +20,19 @@ body {
   background-color: #2e2f42;
   height: 600px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 h1 {
   color: #fff;
   font-size: 56px;
   text-align: center;
   line-height: 1.07;
+  margin-bottom: 32px;
+  width: 496px;
+  height: 120px;
 }
 h3 {
   font-size: 20px;
@@ -37,6 +44,14 @@ h2 {
   text-align: center;
   line-height: 1.1;
 }
+header {
+  display: flex;
+  border-bottom: 1px solid #e7e9fc;
+  justify-content: space-around;
+  height: 72px;
+  align-items: center;
+}
+
 .page-nav .link {
   color: #434455;
   text-decoration: none;
@@ -64,6 +79,8 @@ h2 {
   background: #4d5ae5;
   border-radius: 4px;
   box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
+  padding: 16px 32px 16px 32px;
+  gap: 10px;
 }
 .button:hover {
   background-color: #404bbf;
@@ -105,4 +122,11 @@ footer {
 .portfolio-list,
 .page-nav {
   list-style: none;
+}
+.container {
+  width: 1440px;
+}
+.page-nav {
+  display: flex;
+  gap: 40px;
 }
