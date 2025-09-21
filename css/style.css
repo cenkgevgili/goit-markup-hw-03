@@ -162,7 +162,7 @@ img {
   font-weight: 700;
   color: #2e2f42;
   text-align: center;
-  margin-bottom: 120px;
+  margin-bottom: 72px;
 }
 .portfolio-list h3 {
   color: #2e2f42;
@@ -179,17 +179,16 @@ img {
 }
 footer {
   background-color: #2e2f42;
-  min-height: 312px;
   display: flex;
   flex-direction: column;
   justify-content: center;
+  padding: 100px 156px;
 }
 .footer-text {
   color: #f4f4fd;
   font-size: 16px;
   line-height: 24px;
   max-width: 264px;
-  margin-left: 156px;
 }
 .logo {
   color: #4d5ae5;
@@ -201,8 +200,6 @@ footer {
   line-height: 1.16;
   font-family: Raleway;
   font-weight: 700;
-  margin-top: 100px;
-  margin-left: 156px;
   margin-bottom: 16px;
 }
 .footer-logo {
@@ -236,6 +233,5 @@ footer {
 .values-list {
   display: flex;
   gap: 24px;
-  max-width: 1128px;
-  margin: 120px auto;
+  padding: 120px 156px;
 }
